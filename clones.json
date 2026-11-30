@@ -751,9 +751,13 @@
     "2026-11-28": {
       "count": 40,
       "uniques": 6
+    },
+    "2026-11-29": {
+      "count": 4,
+      "uniques": 4
     }
   },
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "metric": "clones",
   "package": "QBall-Inc/the-bulwark"
 }
