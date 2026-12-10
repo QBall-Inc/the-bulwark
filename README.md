@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <strong>Write-up:</strong> <a href="https://ashaykubal.com/projects/the-bulwark/">The Bulwark on ashaykubal.com</a>
+</p>
+
+<p align="center">
   <a href="#quick-install">Install</a> &middot;
   <a href="#common-workflows">Workflows</a> &middot;
   <a href="#documentation">Docs</a> &middot;
